@@ -1,0 +1,5 @@
+```
+[otel.javaagent 2026-12-16 16:57:47:046 +0530] [http-nio-8080-exec-4] INFO io.opentelemetry.exporter.logging.LoggingSpanExporter - 'create-user' : c7e7648b000c362d7c3fbb9a59039b76 4a4d7cdd19b780e7 INTERNAL [tracer: com.example.observability:] AttributesMap{data={user.id=4, thread.name=http-nio-8080-exec-4, thread.id=43, operation.name=create-user}, capacity=128, totalAddedValues=4}
+[otel.javaagent 2026-12-16 16:57:56:948 +0530] [http-nio-8080-exec-2] INFO io.opentelemetry.exporter.logging.LoggingSpanExporter - 'delete-user' : bf3a781aff66ef1fba7beabf1e264ca0 439151f121e0a645 INTERNAL [tracer: com.example.observability:] AttributesMap{data={user.id=7, thread.name=http-nio-8080-exec-2, thread.id=41, operation.name=delete-user}, capacity=128, totalAddedValues=4}
+[otel.javaagent 2026-12-16 16:57:58:619 +0530] [http-nio-8080-exec-7] INFO io.opentelemetry.exporter.logging.LoggingSpanExporter - 'delete-user' : 9af2afcb3c498ea54cce3bf0301b290c 9f6d183d93ceef9f INTERNAL [tracer: com.example.observability:] AttributesMap{data={user.id=4, thread.name=http-nio-8080-exec-7, thread.id=46, operation.name=delete-user}, capacity=128, totalAddedValues=4}
+```
